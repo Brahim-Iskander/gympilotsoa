@@ -1,4 +1,5 @@
 package com.gymtrack.soap;
+/** SOAP endpoint exposing voucher validation, D17 config and membership verification. */
 
 import org.springframework.ws.server.endpoint.annotation.Endpoint;
 import org.springframework.ws.server.endpoint.annotation.PayloadRoot;
