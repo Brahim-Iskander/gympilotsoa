@@ -112,7 +112,7 @@ public class ProgressGrpcImpl extends ProgressGrpcServiceGrpc.ProgressGrpcServic
                         .setSets(log.getSets())
                         .build());
             }
-        }.
+        }
 
         return builder.build();
     }
