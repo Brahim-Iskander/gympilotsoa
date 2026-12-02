@@ -53,4 +53,4 @@ public class AiGrpcImpl extends AiGrpcServiceGrpc.AiGrpcServiceImplBase {
         responseObserver.onNext(response);
         responseObserver.onCompleted();
     }
-}
+}.
