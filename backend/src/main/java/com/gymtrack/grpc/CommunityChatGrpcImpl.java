@@ -64,4 +64,4 @@ public class CommunityChatGrpcImpl extends CommunityChatGrpcServiceGrpc.Communit
                 .setCreatedAtMillis(msg.getCreatedAt() != null ? msg.getCreatedAt().toEpochMilli() : 0)
                 .build();
     }
-}.
+}
