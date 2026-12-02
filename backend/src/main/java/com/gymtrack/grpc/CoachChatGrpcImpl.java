@@ -88,4 +88,4 @@ public class CoachChatGrpcImpl extends CoachChatGrpcServiceGrpc.CoachChatGrpcSer
                 .setCreatedAtMillis(msg.getCreatedAt() != null ? msg.getCreatedAt().toEpochMilli() : 0)
                 .build();
     }
-}
+}.
