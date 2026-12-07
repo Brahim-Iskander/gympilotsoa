@@ -116,4 +116,4 @@ public class ProgressGrpcImpl extends ProgressGrpcServiceGrpc.ProgressGrpcServic
 
         return builder.build();
     }
-}.
+}
