@@ -31,4 +31,4 @@ message UsageStatusResponse {
   int32 daily_limit = 3;
   int32 monthly_used = 4;
   int32 monthly_limit = 5;
-}
+}.
