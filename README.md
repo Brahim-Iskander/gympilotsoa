@@ -13,7 +13,7 @@ This is **v1** — a production-grade foundation with a premium landing page and
 | Part      | What it does                                                                 |
 |-----------|------------------------------------------------------------------------------|
 | Frontend  | Landing page (hero, stats preview, features, CTA), Sign Up and Sign In pages |
-| Backend   | REST API: register / login / me endpoints with JWT + Spring Security         |
+| Backend   | REST - gRPC - SOAP        |
 | Database  | MongoDB — `users` collection (unique email, BCrypt-hashed passwords)          |
 
 Authentication flow:
