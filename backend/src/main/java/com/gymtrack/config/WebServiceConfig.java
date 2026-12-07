@@ -12,26 +12,32 @@ import org.springframework.ws.wsdl.wsdl11.DefaultWsdl11Definition;
 import org.springframework.xml.xsd.SimpleXsdSchema;
 import org.springframework.xml.xsd.XsdSchema;
 
+/**
+ * Bootstraps the SOAP stack: it registers the message dispatcher servlet under
+ * /ws and publishes the WSDL generated from the payments schema.
+ */
 @EnableWs
 @Configuration
 public class WebServiceConfig extends WsConfigurerAdapter {
 
+    private static final String SOAP_TARGET_NAMESPACE = "http://gymtrack.com/soap/payments";
+
     @Bean
-    public ServletRegistrationBean<MessageDispatcherServlet> messageDispatcherServlet(ApplicationContext context) {
-        MessageDispatcherServlet servlet = new MessageDispatcherServlet();
-        servlet.setApplicationContext(context);
-        servlet.setTransformWsdlLocations(true);
-        return new ServletRegistrationBean<>(servlet, "/ws/*");
+    public ServletRegistrationBean<MessageDispatcherServlet> messageDispatcherServlet(ApplicationContext ctx) {
+        MessageDispatcherServlet dispatcher = new MessageDispatcherServlet();
+        dispatcher.setApplicationContext(ctx);
+        dispatcher.setTransformWsdlLocations(true);
+        return new ServletRegistrationBean<>(dispatcher, "/ws/*");
     }
 
     @Bean(name = "payments")
     public DefaultWsdl11Definition paymentsWsdl11Definition(XsdSchema paymentsSchema) {
-        DefaultWsdl11Definition wsdl = new DefaultWsdl11Definition();
-        wsdl.setPortTypeName("PaymentServicePort");
-        wsdl.setLocationUri("/ws");
-        wsdl.setTargetNamespace("http://gymtrack.com/soap/payments");
-        wsdl.setSchema(paymentsSchema);
-        return wsdl;
+        DefaultWsdl11Definition definition = new DefaultWsdl11Definition();
+        definition.setPortTypeName("PaymentServicePort");
+        definition.setLocationUri("/ws");
+        definition.setTargetNamespace(SOAP_TARGET_NAMESPACE);
+        definition.setSchema(paymentsSchema);
+        return definition;
     }
 
     @Bean
