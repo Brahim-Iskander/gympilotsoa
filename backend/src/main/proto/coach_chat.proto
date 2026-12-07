@@ -44,4 +44,4 @@ message GetUnreadCountRequest {
 
 message UnreadCountResponse {
   int64 unread_count = 1;
-}
+}.
