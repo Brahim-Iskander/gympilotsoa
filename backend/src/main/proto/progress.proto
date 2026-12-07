@@ -59,4 +59,4 @@ message DeleteEntryRequest {
 
 message DeleteEntryResponse {
   bool success = 1;
-}
+}.
