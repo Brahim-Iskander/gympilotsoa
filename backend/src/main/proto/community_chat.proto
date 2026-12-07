@@ -36,4 +36,4 @@ message GetRecentMessagesRequest {}
 
 message GetRecentMessagesResponse {
   repeated CommunityMessageResponse messages = 1;
-}.
+}
