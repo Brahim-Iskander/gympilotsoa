@@ -4,7 +4,7 @@
            xmlns:tns="http://gymtrack.com/soap/payments"
            elementFormDefault="qualified">
 
-    <!-- ══════ Validate Voucher ══════ -->
+    <!-- Voucher validation messages -->
     <xs:element name="ValidateVoucherRequest">
         <xs:complexType>
             <xs:sequence>
@@ -27,7 +27,7 @@
         </xs:complexType>
     </xs:element>
 
-    <!-- ══════ Get D17 Config ══════ -->
+    <!-- D17 transfer configuration messages -->
     <xs:element name="GetD17ConfigRequest">
         <xs:complexType/>
     </xs:element>
@@ -44,7 +44,7 @@
         </xs:complexType>
     </xs:element>
 
-    <!-- ══════ Verify Membership ══════ -->
+    <!-- Membership verification messages -->
     <xs:element name="VerifyMembershipRequest">
         <xs:complexType>
             <xs:sequence>
